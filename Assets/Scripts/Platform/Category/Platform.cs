@@ -4,10 +4,8 @@ public class Platform : MonoBehaviour
 {
     // Component
     protected PlayerController player;
-    protected PlayerHurt hurt;
     protected new AudioManager audio;
     PlayerHeal heal;
-
     
     // Private Values
     bool isPlayerOnPlatform;
@@ -43,7 +41,6 @@ public class Platform : MonoBehaviour
     void AllComponents(GameObject playerObj)
     {
         player = playerObj.GetComponent<PlayerController>();
-        hurt = playerObj.GetComponent<PlayerHurt>();
         heal = playerObj.GetComponent<PlayerHeal>();
         
         audio = GameObject.FindWithTag("AudioManager")
