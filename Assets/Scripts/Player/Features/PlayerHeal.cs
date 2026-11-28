@@ -18,8 +18,6 @@ public class PlayerHeal : MonoBehaviour
 
         player.hpBar[player.currHp].SetActive(true);
         player.currHp++;
-
-        print("回血");
     }
 
 

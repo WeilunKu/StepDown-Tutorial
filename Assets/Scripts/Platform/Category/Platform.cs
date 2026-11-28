@@ -37,7 +37,6 @@ public class Platform : MonoBehaviour
     protected virtual void Features()
     {
         heal.Heal();
-        print($"Player collided with {gameObject.name}");
     }
     
     // === Methods === \\
