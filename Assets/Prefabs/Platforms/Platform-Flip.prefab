@@ -252,4 +252,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a8c7599fd16b17b42b1e44b34af1bee5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Platform_Flip
-  delayTime: 0.4
+  delayTime: 0.2
