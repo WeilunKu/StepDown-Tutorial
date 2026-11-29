@@ -1,6 +1,6 @@
 using UnityEngine;
 
-enum ConveyorDir { Left, Right }
+public enum ConveyorDir { Left, Right }
 public class Platform_Conveyor : Platform
 {
     [SerializeField] ConveyorDir direction;
@@ -12,7 +12,6 @@ public class Platform_Conveyor : Platform
         switch (direction)
         {
             case ConveyorDir.Left:
-                
                 print("collided left Conveyor");
                 break;
             

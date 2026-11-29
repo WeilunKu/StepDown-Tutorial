@@ -2,9 +2,7 @@ using UnityEngine;
 
 public class PlayerJump : MonoBehaviour
 {
-    // PlayerJump
-
-    // Component
+    // Components
     Rigidbody2D rb;
 
     // Inspector

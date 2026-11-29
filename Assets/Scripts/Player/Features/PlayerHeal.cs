@@ -2,8 +2,6 @@ using UnityEngine;
 
 public class PlayerHeal : MonoBehaviour
 {
-// PlayerHeal
-
     PlayerController player;
 
     void Awake()

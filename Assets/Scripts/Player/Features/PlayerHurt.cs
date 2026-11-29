@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class PlayerHurt : MonoBehaviour
 {
+    // Components
     PlayerController player;
 
     void Awake()

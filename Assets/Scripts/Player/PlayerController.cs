@@ -12,12 +12,12 @@ public class PlayerController : MonoBehaviour
     // Inspector Values
     public GameObject[] hpBar;
     
+    // Private Values
+    int ceilingDamage;
+    
     // Hiding
     [HideInInspector] public GameObject currPlatform;
     [HideInInspector] public int currHp, maxHp;
-    
-    // Private Values
-    int ceilingDamage;
     
     // === Life Cycle === //
     void Awake()

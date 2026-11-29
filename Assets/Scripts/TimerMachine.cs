@@ -2,8 +2,6 @@ using UnityEngine;
 
 public class TimerMachine : MonoBehaviour
 {
-    // TimerMachine
-
     float timer;
 
     void Update()
