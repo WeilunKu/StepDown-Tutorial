@@ -2,8 +2,6 @@ using UnityEngine;
 
 public class PlayerHeal : MonoBehaviour
 {
-// PlayerHeal
-
     PlayerController player;
 
     void Awake()
@@ -18,8 +16,6 @@ public class PlayerHeal : MonoBehaviour
 
         player.hpBar[player.currHp].SetActive(true);
         player.currHp++;
-
-        print("回血");
     }
 
 

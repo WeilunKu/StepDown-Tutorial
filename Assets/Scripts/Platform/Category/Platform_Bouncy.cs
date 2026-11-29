@@ -1,7 +1,5 @@
 using UnityEngine;
 
-// Platform_Bouncy
-
 public class Platform_Bouncy : Platform
 {
     PlayerJump jump;
