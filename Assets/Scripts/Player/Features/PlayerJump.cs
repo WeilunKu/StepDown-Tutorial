@@ -2,9 +2,7 @@ using UnityEngine;
 
 public class PlayerJump : MonoBehaviour
 {
-    // PlayerJump
-
-    // Component
+    // Components
     Rigidbody2D rb;
 
     // Inspector
@@ -22,8 +20,6 @@ public class PlayerJump : MonoBehaviour
     {
         rb.linearVelocity = Vector2.up * speed;
         // rb.AddForceY(speed, ForceMode2D.Impulse);
-
-        print("Player Jump");
     }
 
 }

@@ -12,12 +12,12 @@ public class PlayerController : MonoBehaviour
     // Inspector Values
     public GameObject[] hpBar;
     
+    // Private Values
+    int ceilingDamage;
+    
     // Hiding
     [HideInInspector] public GameObject currPlatform;
     [HideInInspector] public int currHp, maxHp;
-    
-    // Private Values
-    int ceilingDamage;
     
     // === Life Cycle === //
     void Awake()
@@ -52,16 +52,21 @@ public class PlayerController : MonoBehaviour
         GameObject otherObject = other.gameObject;
         if (otherObject.CompareTag("Ceiling"))
         {
-            BoxCollider2D platformCollider 
-                = currPlatform.GetComponent<BoxCollider2D>();
-
             ceilingDamage = otherObject.GetComponent<CeilingSpike>().GetDamage();
 
             // Logics
-            platformCollider.enabled = false;
+            FallDown();
             audio.PlayEffect(audio.hurtOnCeilingClip);
             hurt.Hurt(ceilingDamage);
         }
     }
 
+    // === API === //
+    public void FallDown()
+    {
+        BoxCollider2D pltCollider
+            = currPlatform.GetComponent<BoxCollider2D>();
+        
+        pltCollider.enabled = false;
+    }
 }
