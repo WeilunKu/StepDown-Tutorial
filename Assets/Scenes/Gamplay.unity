@@ -668,8 +668,6 @@ MonoBehaviour:
   - {fileID: 8067459826174740894, guid: 8c2b77ab815c6914ea912f187e6b0645, type: 3}
   - {fileID: 8067459826174740894, guid: d249f4ce2bb09c04cb2e3c8a3c691b08, type: 3}
   - {fileID: 8067459826174740894, guid: e1237ebff2235f246a36760b8cecb57e, type: 3}
-  - {fileID: 8067459826174740894, guid: 82e706c70b40b854fbec21d3ca408f2b, type: 3}
-  - {fileID: 8067459826174740894, guid: c1c5c22fac3a1ea44936beaba4e5ab2e, type: 3}
   - {fileID: 8067459826174740894, guid: dc81635b6598d2b428947e9533fd529b, type: 3}
   spawnPoints:
   - {fileID: 2091993183}
