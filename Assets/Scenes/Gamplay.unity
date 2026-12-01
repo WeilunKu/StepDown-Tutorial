@@ -1647,6 +1647,12 @@ MonoBehaviour:
     pitch: 1
     loop: 0
     source: {fileID: 0}
+  - name: Flip
+    clip: {fileID: 8300000, guid: 0a81154a96b5cce4a989e83eb434c3fe, type: 3}
+    volume: 1
+    pitch: 1
+    loop: 0
+    source: {fileID: 0}
   - name: Hurt-Spike
     clip: {fileID: 8300000, guid: 854779d4a675e7640a42581b72539439, type: 3}
     volume: 1

@@ -21,6 +21,7 @@ public class Platform_Flip : Platform
     {
         yield return new WaitForSeconds(delayTime);
         player.FallDown();
+        audio.PlaySound("Flip");
     }
 
     void Flip_Invoke()
