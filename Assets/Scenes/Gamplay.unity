@@ -1629,7 +1629,32 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   sounds:
+  - name: BGM
+    clip: {fileID: 8300000, guid: a1ae47f387ccf8445b26bca523b42584, type: 3}
+    volume: 1
+    pitch: 1
+    loop: 1
   - name: Land
+    clip: {fileID: 8300000, guid: 35011d23749efed41871364b7cce2b35, type: 3}
+    volume: 1
+    pitch: 1
+    loop: 0
+  - name: Jump
+    clip: {fileID: 8300000, guid: 78a94e0d2a1d293479e43dcbc2a9f33d, type: 3}
+    volume: 1
+    pitch: 1
+    loop: 0
+  - name: Hurt-Spike
+    clip: {fileID: 8300000, guid: 35011d23749efed41871364b7cce2b35, type: 3}
+    volume: 1
+    pitch: 1
+    loop: 0
+  - name: Hurt-Ceiling
+    clip: {fileID: 8300000, guid: 35011d23749efed41871364b7cce2b35, type: 3}
+    volume: 1
+    pitch: 1
+    loop: 0
+  - name: Yell
     clip: {fileID: 8300000, guid: 35011d23749efed41871364b7cce2b35, type: 3}
     volume: 1
     pitch: 1
