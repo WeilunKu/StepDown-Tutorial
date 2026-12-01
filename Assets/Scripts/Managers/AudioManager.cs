@@ -29,7 +29,7 @@ public class AudioManager : MonoBehaviour
     {
         Sound snd = Array.Find(sounds, sound => sound.name.Equals(name));
         
-        if (snd is not null)
+        if (snd is null)
             Debug.LogWarning($"sound: {name} was not found");
         
         snd?.source.Play();
