@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class PlayerController : MonoBehaviour
@@ -45,8 +46,13 @@ public class PlayerController : MonoBehaviour
     {
         move.Movement();
     }
-    
-    
+
+    void OnDestroy()
+    {
+        audio.PlaySound("Yell");
+    }
+
+    // Event
     void OnCollisionEnter2D(Collision2D other)
     {
         GameObject otherObject = other.gameObject;
@@ -55,9 +61,9 @@ public class PlayerController : MonoBehaviour
             ceilingDamage = otherObject.GetComponent<CeilingSpike>().GetDamage();
 
             // Logics
-            FallDown();
-            audio.PlayEffect(audio.hurtOnCeilingClip);
             hurt.Hurt(ceilingDamage);
+            FallDown();
+            audio.PlaySound("Hurt-Ceiling");
         }
     }
 

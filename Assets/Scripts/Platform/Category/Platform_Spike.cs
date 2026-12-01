@@ -17,7 +17,7 @@ public class Platform_Spike : Platform
         
         // Logics
         hurt.Hurt(damage);
-        audio.PlayEffect(audio.hurtOnSpikeClip);
+        audio.PlaySound("Hurt-Spike");
     }
 }
 
