@@ -119,37 +119,6 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1 &69242908
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 69242909}
-  m_Layer: 0
-  m_Name: DeathLine
-  m_TagString: Untagged
-  m_Icon: {fileID: 5132851093641282708, guid: 0000000000000000d000000000000000, type: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &69242909
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 69242908}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -1.5, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1925252144}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &184139762
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -668,8 +637,6 @@ MonoBehaviour:
   - {fileID: 8067459826174740894, guid: 8c2b77ab815c6914ea912f187e6b0645, type: 3}
   - {fileID: 8067459826174740894, guid: d249f4ce2bb09c04cb2e3c8a3c691b08, type: 3}
   - {fileID: 8067459826174740894, guid: e1237ebff2235f246a36760b8cecb57e, type: 3}
-  - {fileID: 8067459826174740894, guid: 82e706c70b40b854fbec21d3ca408f2b, type: 3}
-  - {fileID: 8067459826174740894, guid: c1c5c22fac3a1ea44936beaba4e5ab2e, type: 3}
   - {fileID: 8067459826174740894, guid: dc81635b6598d2b428947e9533fd529b, type: 3}
   spawnPoints:
   - {fileID: 2091993183}
@@ -1665,12 +1632,6 @@ MonoBehaviour:
     pitch: 1
     loop: 0
     source: {fileID: 0}
-  - name: Yell
-    clip: {fileID: 8300000, guid: 887c5933ead9d8d498563bcfc69f646f, type: 3}
-    volume: 1
-    pitch: 1
-    loop: 0
-    source: {fileID: 0}
 --- !u!1001 &1324986354
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2053,7 +2014,6 @@ Transform:
   m_Children:
   - {fileID: 842073515}
   - {fileID: 320189980}
-  - {fileID: 69242909}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1925252145
