@@ -1632,6 +1632,12 @@ MonoBehaviour:
     pitch: 1
     loop: 0
     source: {fileID: 0}
+  - name: Yell
+    clip: {fileID: 8300000, guid: 887c5933ead9d8d498563bcfc69f646f, type: 3}
+    volume: 1
+    pitch: 1
+    loop: 0
+    source: {fileID: 0}
 --- !u!1001 &1324986354
 PrefabInstance:
   m_ObjectHideFlags: 0
