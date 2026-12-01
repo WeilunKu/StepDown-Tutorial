@@ -1634,31 +1634,37 @@ MonoBehaviour:
     volume: 1
     pitch: 1
     loop: 1
+    source: {fileID: 0}
   - name: Land
     clip: {fileID: 8300000, guid: 35011d23749efed41871364b7cce2b35, type: 3}
     volume: 1
     pitch: 1
     loop: 0
+    source: {fileID: 0}
   - name: Jump
     clip: {fileID: 8300000, guid: 78a94e0d2a1d293479e43dcbc2a9f33d, type: 3}
     volume: 1
     pitch: 1
     loop: 0
+    source: {fileID: 0}
   - name: Hurt-Spike
-    clip: {fileID: 8300000, guid: 35011d23749efed41871364b7cce2b35, type: 3}
+    clip: {fileID: 8300000, guid: 854779d4a675e7640a42581b72539439, type: 3}
     volume: 1
     pitch: 1
     loop: 0
+    source: {fileID: 0}
   - name: Hurt-Ceiling
-    clip: {fileID: 8300000, guid: 35011d23749efed41871364b7cce2b35, type: 3}
+    clip: {fileID: 8300000, guid: 9c958ec43165fb44ab8ae9372a7fd7f9, type: 3}
     volume: 1
     pitch: 1
     loop: 0
+    source: {fileID: 0}
   - name: Yell
-    clip: {fileID: 8300000, guid: 35011d23749efed41871364b7cce2b35, type: 3}
+    clip: {fileID: 8300000, guid: 887c5933ead9d8d498563bcfc69f646f, type: 3}
     volume: 1
     pitch: 1
     loop: 0
+    source: {fileID: 0}
 --- !u!1001 &1324986354
 PrefabInstance:
   m_ObjectHideFlags: 0

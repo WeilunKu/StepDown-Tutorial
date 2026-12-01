@@ -55,9 +55,9 @@ public class PlayerController : MonoBehaviour
             ceilingDamage = otherObject.GetComponent<CeilingSpike>().GetDamage();
 
             // Logics
-            FallDown();
-            // audio.PlayEffect(audio.hurtOnCeilingClip);
             hurt.Hurt(ceilingDamage);
+            FallDown();
+            audio.PlaySound("Hurt-Ceiling");
         }
     }
 
