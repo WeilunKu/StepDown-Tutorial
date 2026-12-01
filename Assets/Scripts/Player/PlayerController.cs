@@ -56,7 +56,7 @@ public class PlayerController : MonoBehaviour
 
             // Logics
             FallDown();
-            audio.PlayEffect(audio.hurtOnCeilingClip);
+            // audio.PlayEffect(audio.hurtOnCeilingClip);
             hurt.Hurt(ceilingDamage);
         }
     }

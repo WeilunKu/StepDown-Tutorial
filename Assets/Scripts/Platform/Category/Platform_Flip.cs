@@ -11,7 +11,7 @@ public class Platform_Flip : Platform
     {
         base.Features();
         
-        audio.PlayEffect(audio.landClip);
+        // audio.PlayEffect(audio.landClip);
         StartCoroutine(Flip());
         // Invoke(nameof(Flip), delayTime);
     }
