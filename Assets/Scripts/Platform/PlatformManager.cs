@@ -5,6 +5,8 @@ public class PlatformManager : MonoBehaviour
     // Platform Manager
 
     // Component
+    GameManager GM;
+    
     TimerMachine timer;
     PlatformSpawner spawner;
 
@@ -14,6 +16,8 @@ public class PlatformManager : MonoBehaviour
     // === Life Cycle === \\
     void Awake()
     {
+        GM = GameObject.Find("GameManager").GetComponent<GameManager>();
+        
         timer = GetComponent<TimerMachine>();
         spawner = GetComponentInChildren<PlatformSpawner>();
     }
@@ -25,6 +29,8 @@ public class PlatformManager : MonoBehaviour
 
     void Update()
     {
+        if (GM.gameOver) return;
+        
         if (timer.Tip(spawnInterval))
             spawner.Spawn();
     }

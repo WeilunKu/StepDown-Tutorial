@@ -2,17 +2,14 @@ using UnityEngine;
 
 public class PlayerHurt : MonoBehaviour
 {
-    // Components
-    PlayerController player;
+    // Inspector Values
+    [SerializeField] PlayerHealthBar healthBar;
 
-    void Awake()
-    {
-        player = GetComponent<PlayerController>();
-    }
-
+    
+    // === API === //
     public void Hurt(int damage=1)
     {
-        int currHP = player.currHp;
+        int currHP = healthBar.currHealth;
         if (currHP <= 0)
             return;
         
@@ -21,8 +18,8 @@ public class PlayerHurt : MonoBehaviour
             int vaildIndex = currHP - i;
             if (vaildIndex < 0) return;
             
-            player.hpBar[vaildIndex].SetActive(false);
-            player.currHp --;
+            healthBar.healthPoints[vaildIndex].SetActive(false);
+            healthBar.currHealth--;
         }
     }
 

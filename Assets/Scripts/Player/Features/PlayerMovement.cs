@@ -3,6 +3,7 @@ using UnityEngine;
 public class PlayerMovement : MonoBehaviour
 {
     // Component
+    GameManager GM;
     Rigidbody2D rb;
 
     // Inspector Values
@@ -16,6 +17,8 @@ public class PlayerMovement : MonoBehaviour
     // === Life Cycle === //
     void Awake()
     {
+        GM = GameObject.Find("GameManager").GetComponent<GameManager>();
+        
         rb = GetComponent<Rigidbody2D>();
     }
 
@@ -23,6 +26,12 @@ public class PlayerMovement : MonoBehaviour
     // === API === //
     public void Movement()
     {
+        if (GM.gameOver)
+        {
+            rb.bodyType = RigidbodyType2D.Static;
+            return;
+        }
+        
         Vector2 movement =
             (moveDir * speed) + (Vector2.up * rb.linearVelocityY);
         

@@ -5,36 +5,28 @@ public class PlayerController : MonoBehaviour
 {
     // Components
     new AudioManager audio;
+    GameManager GM;
     
     Destroyer destroyer;
     PlayerMovement move;
     PlayerHurt hurt;
-    
-    // Inspector Values
-    public GameObject[] hpBar;
     
     // Private Values
     int ceilingDamage;
     
     // Hiding
     [HideInInspector] public GameObject currPlatform;
-    [HideInInspector] public int currHp, maxHp;
+
     
     // === Life Cycle === //
     void Awake()
     {
-        audio = GameObject.FindWithTag("AudioManager")
-            .GetComponent<AudioManager>();
+        audio = GameObject.FindWithTag("AudioManager").GetComponent<AudioManager>();
+        GM = GameObject.FindWithTag("GameManager").GetComponent<GameManager>();
         
         destroyer = GetComponent<Destroyer>();
         move = GetComponent<PlayerMovement>();
         hurt = GetComponent<PlayerHurt>();
-    }
-
-    void Start()
-    {
-        currHp = hpBar.Length;
-        maxHp = hpBar.Length;
     }
     
     void Update()
@@ -49,6 +41,7 @@ public class PlayerController : MonoBehaviour
 
     void OnDestroy()
     {
+        GM.gameOver = true;
         audio.PlaySound("Yell");
     }
 
