@@ -20,7 +20,8 @@ public class Destroyer : MonoBehaviour
         if (isPositive && higherThanTarget ||
             !isPositive && lowerThanTarget)
         {
-            Destroy(gameObject);
+            gameObject.SetActive(false);
+            // Destroy(gameObject);
         }
 
     }

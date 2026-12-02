@@ -39,10 +39,14 @@ public class PlayerController : MonoBehaviour
         move.Movement();
     }
 
+    void OnDisable()
+    {
+        Losing();
+    }
+
     void OnDestroy()
     {
-        audio.PlaySound("Yell");
-        GM.gameOver = true;
+        Losing();
     }
 
     // Event
@@ -60,6 +64,13 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    // === Methods === //
+    void Losing()
+    {
+        audio.PlaySound("Yell");
+        GM.gameOver = true;
+    }
+    
     // === API === //
     public void FallDown()
     {
