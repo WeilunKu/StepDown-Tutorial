@@ -693,6 +693,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 24e6f0594ca71364a847a249a032619e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  gameOver: 0
 --- !u!1001 &509139432
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1292,6 +1293,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 926123746}
+  - component: {fileID: 926123747}
   m_Layer: 0
   m_Name: HealthBar
   m_TagString: Untagged
@@ -1322,6 +1324,18 @@ Transform:
   - {fileID: 1128800156}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &926123747
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 926123745}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a75f4a9b8ae9ee46bcb8be835d2f2c5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HealthBar
 --- !u!1 &1019408513 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 9179411144150229948, guid: 6694ecb81d6544a4f8d62fb2504b4def, type: 3}
@@ -2473,8 +2487,8 @@ SceneRoots:
   - {fileID: 519420032}
   - {fileID: 1129100984}
   - {fileID: 501487644}
+  - {fileID: 926123746}
   - {fileID: 284094497}
   - {fileID: 1960117288}
   - {fileID: 584661318}
   - {fileID: 1925252144}
-  - {fileID: 926123746}
