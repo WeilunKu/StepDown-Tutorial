@@ -32,6 +32,7 @@ public class AudioManager : MonoBehaviour
         if (snd.source is null)
             Debug.LogWarning($"sound: {name} was not found");
 
-        snd?.source.Play();
+        if (snd?.source is not null)
+            snd?.source.Play();
     }
 }

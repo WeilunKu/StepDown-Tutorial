@@ -2,11 +2,11 @@ using UnityEngine;
 
 public class Destroyer : MonoBehaviour
 {
-    [SerializeField] float destroyPositonY;
+    [SerializeField] protected float destroyPositonY;
     
     
     // === API === \\
-    public void DestroyAtHeight(bool isPositive)
+    public virtual void DestroyAtHeight(bool isPositive)
     {
         float targetHeight, currentHeight;
         targetHeight = destroyPositonY;
@@ -20,9 +20,7 @@ public class Destroyer : MonoBehaviour
         if (isPositive && higherThanTarget ||
             !isPositive && lowerThanTarget)
         {
-            gameObject.SetActive(false);
-            // Destroy(gameObject);
+            Destroy(gameObject);
         }
-
     }
 }
