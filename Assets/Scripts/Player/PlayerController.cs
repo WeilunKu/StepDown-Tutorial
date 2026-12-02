@@ -5,6 +5,7 @@ public class PlayerController : MonoBehaviour
 {
     // Components
     new AudioManager audio;
+    GameManager GM;
     
     Destroyer destroyer;
     PlayerMovement move;
@@ -23,8 +24,8 @@ public class PlayerController : MonoBehaviour
     // === Life Cycle === //
     void Awake()
     {
-        audio = GameObject.FindWithTag("AudioManager")
-            .GetComponent<AudioManager>();
+        audio = GameObject.FindWithTag("AudioManager").GetComponent<AudioManager>();
+        GM = GameObject.FindWithTag("GameManager").GetComponent<GameManager>();
         
         destroyer = GetComponent<Destroyer>();
         move = GetComponent<PlayerMovement>();
@@ -50,6 +51,7 @@ public class PlayerController : MonoBehaviour
     void OnDestroy()
     {
         audio.PlaySound("Yell");
+        GM.gameOver = true;
     }
 
     // Event
