@@ -565,7 +565,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4437f9715df4ceb47b6d0cd62b184f5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHeal
-  HealthBar: {fileID: 926123747}
+  healthBar: {fileID: 926123747}
 --- !u!114 &284094508
 MonoBehaviour:
   m_ObjectHideFlags: 0
