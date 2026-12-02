@@ -18,7 +18,6 @@ public class PlayerMovement : MonoBehaviour
     void Awake()
     {
         GM = GameObject.Find("GameManager").GetComponent<GameManager>();
-        
         rb = GetComponent<Rigidbody2D>();
     }
 
@@ -40,5 +39,4 @@ public class PlayerMovement : MonoBehaviour
 
     public void SetMoveDirection(Vector2 dir)
         => moveDir = dir;
-
 }
