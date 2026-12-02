@@ -20,11 +20,10 @@ public class PlatformController : MonoBehaviour
 
     void Update()
     {
+        if(GM.gameOver) return;
+        
         // platform rise
-        if (!GM.gameOver)
-        {
-            rise.Rising();
-        }
+        rise.Rising();
         
         // platform destroyed
         destroyer.DestroyAtHeight(isPositive: true);
