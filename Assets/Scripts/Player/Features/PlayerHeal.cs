@@ -2,15 +2,15 @@ using UnityEngine;
 
 public class PlayerHeal : MonoBehaviour
 {
-    [SerializeField] PlayerHealthBar HealthBar;
+    [SerializeField] PlayerHealthBar healthBar;
 
     public void Heal()
     {
-        if (HealthBar.currHealth >= HealthBar.maxHealth)
+        if (healthBar.currHealth >= healthBar.maxHealth)
             return;
     
-        HealthBar.healthPoints[HealthBar.currHealth].SetActive(true);
-        HealthBar.currHealth++;
+        healthBar.healthPoints[healthBar.currHealth].SetActive(true);
+        healthBar.currHealth++;
     }
 
 

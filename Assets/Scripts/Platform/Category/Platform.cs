@@ -34,7 +34,7 @@ public class Platform : MonoBehaviour
     // === Inheritance === //
     protected virtual void Features()
     {
-        // heal.Heal();
+        heal.Heal();
     }
     
     // === Methods === \\
