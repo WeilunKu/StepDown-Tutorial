@@ -1,24 +1,37 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class PlayerInputHandler : MonoBehaviour
 {
     // Components
-    PlayerMovement movement;
+    GameManager GM;
+    
+    // Inspector Values
+    [Header("Player Components")]
+    [SerializeField] PlayerMovement movement;
 
     
     // === Life Cycle === //
     void Awake()
     {
-        movement = GetComponentInParent<PlayerMovement>();
+        GM = GameObject.Find("GameManager").GetComponent<GameManager>();
     }
 
     
-    // === Enable API === //
+    // === API === //
     public void OnMove(InputAction.CallbackContext ctx)
     {
         Vector2 dir = ctx.ReadValue<Vector2>();
         movement.SetMoveDirection(dir);
     }
 
+    public void OnRestart(InputAction.CallbackContext ctx)
+    {
+        if (GM.gameOver)
+        {
+            print("Restart");
+        }
+        print(GM.gameOver);
+    }
 }
