@@ -12,6 +12,4 @@ public class PlayerHeal : MonoBehaviour
         healthBar.healthPoints[healthBar.currHealth].SetActive(true);
         healthBar.currHealth++;
     }
-
-
 }
