@@ -1660,7 +1660,7 @@ MonoBehaviour:
   sounds:
   - name: BGM
     clip: {fileID: 8300000, guid: a1ae47f387ccf8445b26bca523b42584, type: 3}
-    volume: 1
+    volume: 0.45
     pitch: 1
     loop: 1
     source: {fileID: 0}
