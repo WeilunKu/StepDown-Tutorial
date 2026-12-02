@@ -11,15 +11,12 @@ public class PlayerController : MonoBehaviour
     PlayerMovement move;
     PlayerHurt hurt;
     
-    // Inspector Values
-    public GameObject[] hpBar;
-    
     // Private Values
     int ceilingDamage;
     
     // Hiding
     [HideInInspector] public GameObject currPlatform;
-    [HideInInspector] public int currHp, maxHp;
+
     
     // === Life Cycle === //
     void Awake()
@@ -30,12 +27,6 @@ public class PlayerController : MonoBehaviour
         destroyer = GetComponent<Destroyer>();
         move = GetComponent<PlayerMovement>();
         hurt = GetComponent<PlayerHurt>();
-    }
-
-    void Start()
-    {
-        currHp = hpBar.Length;
-        maxHp = hpBar.Length;
     }
     
     void Update()

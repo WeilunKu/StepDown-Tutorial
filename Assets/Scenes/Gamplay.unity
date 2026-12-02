@@ -480,18 +480,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 30be1914efb5fd94dbf9c85a70e39682, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
-  hpBar:
-  - {fileID: 909929552}
-  - {fileID: 577431702}
-  - {fileID: 1019408513}
-  - {fileID: 812861282}
-  - {fileID: 838660562}
-  - {fileID: 184139764}
-  - {fileID: 1128235296}
-  - {fileID: 1128800157}
   currPlatform: {fileID: 0}
-  currHp: 0
-  maxHp: 0
 --- !u!61 &284094504
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -576,6 +565,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4437f9715df4ceb47b6d0cd62b184f5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHeal
+  healthBar: {fileID: 926123747}
 --- !u!114 &284094508
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -588,6 +578,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 06ab331941d51214a9d35b8ebe2977ee, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHurt
+  healthBar: {fileID: 926123747}
 --- !u!1 &320189979
 GameObject:
   m_ObjectHideFlags: 0
@@ -693,6 +684,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 24e6f0594ca71364a847a249a032619e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  gameOver: 0
 --- !u!1001 &509139432
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1292,8 +1284,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 926123746}
+  - component: {fileID: 926123747}
   m_Layer: 0
-  m_Name: HealthBar
+  m_Name: PlayerHealthBar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1322,6 +1315,29 @@ Transform:
   - {fileID: 1128800156}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &926123747
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 926123745}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a75f4a9b8ae9ee46bcb8be835d2f2c5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HealthBar
+  healthPoints:
+  - {fileID: 909929552}
+  - {fileID: 577431702}
+  - {fileID: 1019408513}
+  - {fileID: 812861282}
+  - {fileID: 838660562}
+  - {fileID: 184139764}
+  - {fileID: 1128235296}
+  - {fileID: 1128800157}
+  maxHealth: 0
+  currHealth: 0
 --- !u!1 &1019408513 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 9179411144150229948, guid: 6694ecb81d6544a4f8d62fb2504b4def, type: 3}
@@ -2473,8 +2489,8 @@ SceneRoots:
   - {fileID: 519420032}
   - {fileID: 1129100984}
   - {fileID: 501487644}
+  - {fileID: 926123746}
   - {fileID: 284094497}
   - {fileID: 1960117288}
   - {fileID: 584661318}
   - {fileID: 1925252144}
-  - {fileID: 926123746}
