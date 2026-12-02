@@ -16,7 +16,7 @@ public class Platform_Spike : Platform
         hurt = player.GetComponent<PlayerHurt>();
         
         // Logics
-        // hurt.Hurt(damage);
+        hurt.Hurt(damage);
         audio.PlaySound("Hurt-Spike");
     }
 }
