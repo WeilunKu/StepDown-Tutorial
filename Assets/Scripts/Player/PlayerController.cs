@@ -42,6 +42,7 @@ public class PlayerController : MonoBehaviour
     void OnDestroy()
     {
         GM.gameOver = true;
+        audio.PlaySound("Yell");
     }
 
     // Event

@@ -13,20 +13,4 @@ public class GameManager : MonoBehaviour
     {
         audio = GameObject.Find("AudioManager").GetComponent<AudioManager>();
     }
-
-    private void Update()
-    {
-        if (gameOver)
-        {
-            if (healthBar.currHealth <= 0)
-            {
-                print("Game Over with Health");
-                // audio.PlaySound("");
-            }
-            else
-            {
-                audio.PlaySound("Yell");
-            }
-        }
-    }
 }
