@@ -4,13 +4,16 @@ using UnityEngine;
 public class PlatformController : MonoBehaviour
 {
     // Components
+    GameManager GM;
+    
     PlatformRise rise;
     Destroyer destroyer;
-    
     
     // === Life Cycle === //
     void Awake()
     {
+        GM = GameObject.Find("GameManager").GetComponent<GameManager>();
+        
         rise = GetComponent<PlatformRise>();
         destroyer = GetComponent<Destroyer>();
     }
@@ -18,7 +21,10 @@ public class PlatformController : MonoBehaviour
     void Update()
     {
         // platform rise
-        rise.Rising();
+        if (!GM.gameOver)
+        {
+            rise.Rising();
+        }
         
         // platform destroyed
         destroyer.DestroyAtHeight(isPositive: true);
