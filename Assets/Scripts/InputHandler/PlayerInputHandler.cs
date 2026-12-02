@@ -6,16 +6,14 @@ public class PlayerInputHandler : MonoBehaviour
 {
     // Components
     GameManager GM;
-    
-    // Inspector Values
-    [Header("Player Components")]
-    [SerializeField] PlayerMovement movement;
-
+    PlayerMovement movement;
     
     // === Life Cycle === //
     void Awake()
     {
         GM = GameObject.Find("GameManager").GetComponent<GameManager>();
+        
+        movement = GetComponentInParent<PlayerMovement>();
     }
 
     
@@ -24,14 +22,5 @@ public class PlayerInputHandler : MonoBehaviour
     {
         Vector2 dir = ctx.ReadValue<Vector2>();
         movement.SetMoveDirection(dir);
-    }
-
-    public void OnRestart(InputAction.CallbackContext ctx)
-    {
-        if (GM.gameOver)
-        {
-            SceneManager.LoadScene(SceneManager.GetActiveScene().name);
-            print("Restart");
-        }
     }
 }
