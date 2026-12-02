@@ -44,10 +44,10 @@ public class PlayerController : MonoBehaviour
         Losing();
     }
 
-    void OnDestroy()
-    {
-        Losing();
-    }
+    // void OnDestroy()
+    // {
+    //     Losing();
+    // }
 
     // Event
     void OnCollisionEnter2D(Collision2D other)
@@ -67,8 +67,8 @@ public class PlayerController : MonoBehaviour
     // === Methods === //
     void Losing()
     {
-        audio.PlaySound("Yell");
         GM.gameOver = true;
+        audio?.PlaySound("Yell");
     }
     
     // === API === //

@@ -30,8 +30,8 @@ public class PlayerInputHandler : MonoBehaviour
     {
         if (GM.gameOver)
         {
+            SceneManager.LoadScene(SceneManager.GetActiveScene().name);
             print("Restart");
         }
-        print(GM.gameOver);
     }
 }
