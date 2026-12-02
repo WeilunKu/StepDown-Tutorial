@@ -9,14 +9,14 @@ public class PlayerHeal : MonoBehaviour
         player = GetComponent<PlayerController>();
     }
 
-    public void Heal()
-    {
-        if (player.currHp >= player.maxHp)
-            return;
-
-        player.hpBar[player.currHp].SetActive(true);
-        player.currHp++;
-    }
+    // public void Heal()
+    // {
+    //     if (player.currHp >= player.maxHp)
+    //         return;
+    //
+    //     player.hpBar[player.currHp].SetActive(true);
+    //     player.currHp++;
+    // }
 
 
 }

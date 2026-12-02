@@ -12,14 +12,14 @@ public class PlayerController : MonoBehaviour
     PlayerHurt hurt;
     
     // Inspector Values
-    public GameObject[] hpBar;
+    // public GameObject[] hpBar;
     
     // Private Values
     int ceilingDamage;
     
     // Hiding
     [HideInInspector] public GameObject currPlatform;
-    [HideInInspector] public int currHp, maxHp;
+    // [HideInInspector] public int currHp, maxHp;
     
     // === Life Cycle === //
     void Awake()
@@ -32,11 +32,11 @@ public class PlayerController : MonoBehaviour
         hurt = GetComponent<PlayerHurt>();
     }
 
-    void Start()
-    {
-        currHp = hpBar.Length;
-        maxHp = hpBar.Length;
-    }
+    // void Start()
+    // {
+    //     currHp = hpBar.Length;
+    //     maxHp = hpBar.Length;
+    // }
     
     void Update()
     {
@@ -63,7 +63,7 @@ public class PlayerController : MonoBehaviour
             ceilingDamage = otherObject.GetComponent<CeilingSpike>().GetDamage();
 
             // Logics
-            hurt.Hurt(ceilingDamage);
+            // hurt.Hurt(ceilingDamage);
             FallDown();
             audio.PlaySound("Hurt-Ceiling");
         }
