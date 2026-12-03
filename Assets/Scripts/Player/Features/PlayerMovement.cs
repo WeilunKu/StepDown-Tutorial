@@ -6,6 +6,7 @@ public class PlayerMovement : MonoBehaviour
     GameManager GM;
     Rigidbody2D rb;
     Animator anim;
+    SpriteRenderer sprite;
 
     // Inspector Values
     [Header("Speed")]
@@ -22,6 +23,7 @@ public class PlayerMovement : MonoBehaviour
         GM = GameObject.Find("GameManager").GetComponent<GameManager>();
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponentInChildren<Animator>();
+        sprite = GetComponentInChildren<SpriteRenderer>();
     }
     
     // === Methods === //
@@ -33,6 +35,13 @@ public class PlayerMovement : MonoBehaviour
         isMoving = moving;
         
         anim.SetTrigger(moving ? "Move" : "Idle");
+        FlipSprite();
+    }
+
+    void FlipSprite()
+    {
+        if (moveDir != Vector2.zero)
+            sprite.flipX = moveDir.x < 0;
     }
     
     // === API === //
