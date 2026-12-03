@@ -5,6 +5,7 @@ public class PlayerMovement : MonoBehaviour
     // Component
     GameManager GM;
     Rigidbody2D rb;
+    Animator anim;
 
     // Inspector Values
     [Header("Speed")]
@@ -12,6 +13,7 @@ public class PlayerMovement : MonoBehaviour
 
     // Private Values
     Vector2 moveDir; // Direction
+    bool isMoving;
 
 
     // === Life Cycle === //
@@ -19,9 +21,20 @@ public class PlayerMovement : MonoBehaviour
     {
         GM = GameObject.Find("GameManager").GetComponent<GameManager>();
         rb = GetComponent<Rigidbody2D>();
+        anim = GetComponentInChildren<Animator>();
     }
-
-
+    
+    // === Methods === //
+    void AnimationUpdates()
+    {
+        bool moving = moveDir != Vector2.zero;
+        
+        if (moving == isMoving) return;
+        isMoving = moving;
+        
+        anim.SetTrigger(moving ? "Move" : "Idle");
+    }
+    
     // === API === //
     public void Movement()
     {
@@ -35,6 +48,8 @@ public class PlayerMovement : MonoBehaviour
             (moveDir * speed) + (Vector2.up * rb.linearVelocityY);
         
         rb.linearVelocity = movement;
+        
+        AnimationUpdates();
     }
 
     public void SetMoveDirection(Vector2 dir)
