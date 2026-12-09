@@ -5,14 +5,11 @@ using UnityEngine.SceneManagement;
 public class PlayerInputHandler : MonoBehaviour
 {
     // Components
-    GameManager GM;
     PlayerMovement movement;
     
     // === Life Cycle === //
     void Awake()
     {
-        GM = GameObject.Find("GameManager").GetComponent<GameManager>();
-        
         movement = GetComponentInParent<PlayerMovement>();
     }
 
