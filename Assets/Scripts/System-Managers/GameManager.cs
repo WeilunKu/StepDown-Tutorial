@@ -47,6 +47,18 @@ public class GameManager : MonoBehaviour
         print("Exit Game");
     }
 
+
+    public void GameOverUI()
+    {
+        UI.ShowGameOverPanel();
+    }
+
+    public void RestartGameUI()
+    {
+        UI.HideGameOverPanel();
+    }
+    
+    
     public void MainMenu()
     {
         SceneManager.LoadScene(0);
@@ -56,6 +68,7 @@ public class GameManager : MonoBehaviour
     {
         SceneManager.LoadScene(1);
     }
+    
     
     // === Method === //
     void SwitchState(GameState newState)
