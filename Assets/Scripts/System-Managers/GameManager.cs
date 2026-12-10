@@ -4,12 +4,15 @@ using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
-    [HideInInspector] public bool gameOver;
-    [SerializeField] PlayerHealthBar healthBar;
+    // Component
     new AudioManager audio;
-
-    public GameState currentState;
     
+    // Hiding
+    [HideInInspector] public bool gameOver;
+    [HideInInspector] public GameState currentState;
+    
+    // Inspector Values
+    [SerializeField] PlayerHealthBar healthBar;
     [SerializeField] PauseUI pausePanel;
     
     void Awake()
