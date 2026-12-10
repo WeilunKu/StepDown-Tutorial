@@ -5,11 +5,15 @@ using UnityEngine.SceneManagement;
 public class PlayerInputHandler : MonoBehaviour
 {
     // Components
+    GameManager GM;
+    
     PlayerMovement movement;
     
     // === Life Cycle === //
     void Awake()
     {
+        GM = GameObject.FindWithTag("GameManager").GetComponent<GameManager>();
+        
         movement = GetComponentInParent<PlayerMovement>();
     }
 
@@ -19,5 +23,21 @@ public class PlayerInputHandler : MonoBehaviour
     {
         Vector2 dir = ctx.ReadValue<Vector2>();
         movement.SetMoveDirection(dir);
+    }
+
+    public void OnPause(InputAction.CallbackContext ctx)
+    {
+        print("OnPause");
+        
+        switch (GM.currentState)
+        {
+            case GameState.Pause:
+                GM.ResumeGame();
+                break;
+            
+            case GameState.Gameplay:
+                GM.PauseGame();
+                break;
+        }
     }
 }
