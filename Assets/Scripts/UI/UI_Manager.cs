@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class UI_Manager : MonoBehaviour
@@ -6,6 +7,14 @@ public class UI_Manager : MonoBehaviour
     [SerializeField] GameObject pausePanel;
     [SerializeField] GameObject gameOverPanel;
     
+    
+    // === Life Cycle === //
+    void Start()
+    {
+        HidePausePanel();
+        HideGameOverPanel();
+    }
+
     // === API === //
     public void ShowPausePanel()
     {
