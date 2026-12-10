@@ -3878,6 +3878,10 @@ PrefabInstance:
       value: GameManager
       objectReference: {fileID: 0}
     - target: {fileID: 1518274056083042375, guid: 290d4ebc432079847a4e5a15d3161792, type: 3}
+      propertyPath: UI
+      value: 
+      objectReference: {fileID: 1294775624}
+    - target: {fileID: 1518274056083042375, guid: 290d4ebc432079847a4e5a15d3161792, type: 3}
       propertyPath: healthBar
       value: 
       objectReference: {fileID: 926123747}

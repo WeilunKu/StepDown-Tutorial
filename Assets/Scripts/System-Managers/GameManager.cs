@@ -13,7 +13,7 @@ public class GameManager : MonoBehaviour
     
     // Inspector Values
     [SerializeField] PlayerHealthBar healthBar;
-    [SerializeField] PauseUI pausePanel;
+    [SerializeField] UI_Manager UI;
     
     void Awake()
     {
@@ -28,7 +28,7 @@ public class GameManager : MonoBehaviour
     public void PauseGame()
     {
         SwitchState(GameState.Pause);
-        pausePanel.Show();
+        UI.ShowPausePanel();
         
         audio.StopSound("BGM");
     }
@@ -36,7 +36,7 @@ public class GameManager : MonoBehaviour
     public void ResumeGame()
     {
         SwitchState(GameState.Gameplay);
-        pausePanel.Hide();
+        UI.HidePausePanel();
         
         audio.PlaySound("BGM");
     }
