@@ -28,6 +28,11 @@ public class PlayerController : MonoBehaviour
         move = GetComponent<PlayerMovement>();
         hurt = GetComponent<PlayerHurt>();
     }
+
+    void Start()
+    {
+        GM.RestartGameUI();
+    }
     
     void Update()
     {
@@ -43,6 +48,8 @@ public class PlayerController : MonoBehaviour
     {
         GM.gameOver = true;
         audio.PlaySound("Yell");
+        
+        GM.GameOverUI();
     }
 
     // Event

@@ -4,6 +4,7 @@ public class PlayerJump : MonoBehaviour
 {
     // Components
     Rigidbody2D rb;
+    Animator anim;
 
     // Inspector
     [SerializeField, Range(1f, 20f)]
@@ -13,6 +14,7 @@ public class PlayerJump : MonoBehaviour
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
+        anim = GetComponentInChildren<Animator>();
     }
 
     // === API === \\
@@ -20,6 +22,7 @@ public class PlayerJump : MonoBehaviour
     {
         rb.linearVelocity = Vector2.up * speed;
         // rb.AddForceY(speed, ForceMode2D.Impulse);
+        
+        anim.SetTrigger("Jump");
     }
-
 }
